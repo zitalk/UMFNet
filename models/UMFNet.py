@@ -231,7 +231,7 @@ class Predictor(nn.Module):
 class UMFNet(nn.Module):
     SWIN_CHANNELS = (128, 256, 512, 1024)
 
-    def __init__(self, swin_embed_dim=128, swin_depths=(2, 2, 18, 2), swin_heads=(4, 8, 16, 32), fuse_layers=(True, True, True, True)):
+    def __init__(self, swin_embed_dim=128, swin_depths=(2, 2, 18, 2), swin_heads=(4, 8, 16, 32), fuse_layers=(True, True, False, False)):
         super().__init__()
         assert len(fuse_layers) == 4
         self.fuse_layers = fuse_layers
