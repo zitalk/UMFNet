@@ -24,8 +24,6 @@
     <img src="./fig/overview.png" alt="Overview" />
 </p>
 
-RGB-T salient object detection (SOD) typically assumes well-aligned image pairs. In practice, visible and thermal cameras have different fields of view and optics, resulting in **unaligned modality pairs** that severely degrade fusion quality. We propose **UMFNet**, which explicitly models per-modality uncertainty to handle spatial misalignment. Each modality's features are treated as a **Gaussian random variable**: uncertain (misaligned) regions produce high variance, which is then used to suppress unreliable cross-modal influence during fusion. Specifically, we introduce an **U**ncertainty-**A**ware **M**odule (**UAM**) that encodes RGB and thermal features as stochastic latent codes via reparameterization, and a **C**onfidence-**G**uided **M**odulation module (**CGM**) that converts uncertainty estimates into spatial confidence weights for selective cross-modal injection. Built on a dual Swin-B backbone with a progressive decoder, UMFNet achieves robust salient object detection under real-world unaligned conditions.
-
 
 ## 🕹️ Getting Started
 
@@ -76,6 +74,8 @@ bash run_umfnet_train.sh
 
 
 #### Evaluation
+
+Download a [Model](https://pan.baidu.com/s/1vz2KGYn_bYNgWXiwVvLb2w) checkpoint and [Results](https://pan.baidu.com/share/init?surl=_7tFAgx8mqfmB4bEOsxWvQ)，code="TJUT".
 
 ```bash
 python UMFNet_test.py \
