@@ -16,6 +16,7 @@
 
 <div align="center">
   <a href="https://www.apache.org/licenses/"><img src="https://img.shields.io/badge/License-Apache%202.0-yellow" alt="License" style="height:20px;"></a>
+  <a href="https://arxiv.org/abs/2612.00898"><img src="https://img.shields.io/badge/arXiv-2612.00898-b31b1b.svg" alt="arXiv" style="height:20px;"></a>
 </div>
 
 ## 🛠️ Method Overview
